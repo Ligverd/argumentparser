@@ -1,3 +1,6 @@
+![C++11](https://img.shields.io/badge/C%2B%2B-11-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 # ArgumentParser
 
 A simple command-line argument parser for C++11. Two files, 540 lines, no dependencies other than STL.
