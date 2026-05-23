@@ -101,6 +101,12 @@ private:
     Argument& bind(std::vector<std::string> &v) {
       bindFunction = [&](){
         v = value;
+        for (auto it = v.begin(); it != v.end();) {
+          if (it->empty())
+            it = v.erase(it);
+          else
+            it++;
+        }
       };
       return *this;
     }
